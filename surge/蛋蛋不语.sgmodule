@@ -1,0 +1,17 @@
+#!name=蛋蛋不语VIP解锁
+#!desc=蛋蛋不语 - 解锁会员（自包含 jq 版，无外部脚本；覆盖旧 IP、supabase.opengl.top、sb.danboxingqiu.cn 三后端。原 mickeu 版已 404，合并 mickeu 覆盖范围与 IrisCode jq 实现）
+#!author=mickeu / IrisCode (merged)
+#!category=解锁增强
+#!date=2026-12-28
+
+[Rule]
+IP-CIDR,38.76.202.248/32,DIRECT,no-resolve
+DOMAIN-SUFFIX,supabase.opengl.top,DIRECT
+DOMAIN-SUFFIX,sb.danboxingqiu.cn,DIRECT
+
+[Body Rewrite]
+http-response-jq ^https?:\/\/38\.76\.202\.248:8000\/.*profiles.* '{vip_status:true, vip_level:9, vip_expire_at:"2099-09-19T22:21:06.147807+00:00"} as $p | if type == "array" then map(. + $p) else . + $p end'
+http-response-jq ^https?:\/\/[a-z0-9.-]*(danboxingqiu\.cn|opengl\.top)\/.*profiles.* '{vip_status:true, vip_level:9, vip_expire_at:"2099-09-19T22:21:06.147807+00:00"} as $p | if type == "array" then map(. + $p) else . + $p end'
+
+[MITM]
+hostname = %APPEND% 38.76.202.248, supabase.opengl.top, *.opengl.top, sb.danboxingqiu.cn, *.danboxingqiu.cn
