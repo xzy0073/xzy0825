@@ -1,0 +1,16 @@
+#!name=蛋蛋不语VIP解锁
+#!desc=蛋蛋不语解锁会员（Loon版，由用户仓库 surge/蛋蛋不语.sgmodule 转换；jq 改写 profiles 接口）
+#!author=mickeu / IrisCode (merged)
+#!category=解锁增强
+
+[Rule]
+IP-CIDR,38.76.202.248/32,DIRECT,no-resolve
+DOMAIN-SUFFIX,supabase.opengl.top,DIRECT
+DOMAIN-SUFFIX,sb.danboxingqiu.cn,DIRECT
+
+[Rewrite]
+^https?:\/\/38\.76\.202\.248:8000\/.*profiles.* response-body-json-jq '{vip_status:true, vip_level:9, vip_expire_at:"2099-09-19T22:21:06.147807+00:00"} as $p | if type == "array" then map(. + $p) else . + $p end'
+^https?:\/\/[a-z0-9.-]*(danboxingqiu\.cn|opengl\.top)\/.*profiles.* response-body-json-jq '{vip_status:true, vip_level:9, vip_expire_at:"2099-09-19T22:21:06.147807+00:00"} as $p | if type == "array" then map(. + $p) else . + $p end'
+
+[Mitm]
+hostname = 38.76.202.248, supabase.opengl.top, *.opengl.top, sb.danboxingqiu.cn, *.danboxingqiu.cn
