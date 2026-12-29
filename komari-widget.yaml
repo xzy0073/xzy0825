@@ -12,7 +12,7 @@ env_schema:
 scriptings:
   - generic:
       name: "komari-widget"
-      script_url: "https://raw.githubusercontent.com/x270612734-png/xzy0825/main/komari-widget.js"
+      script_url: "https://raw.githubusercontent.com/xzy0073/xzy0825/main/komari-widget.js"
       update_interval: 300
       timeout: 30
 

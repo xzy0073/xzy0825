@@ -4,10 +4,10 @@
 #!category=签到
 
 [Script]
-http-request ^https:\/\/api\.pingmeapp\.net\/app\/queryBalanceAndBonus script-path=https://raw.githubusercontent.com/x270612734-png/xzy0825/main/pingme.js,timeout=60,tag=PingMe获取token
-http-request ^https:\/\/api\.wetalkapp\.com\/app\/queryBalanceAndBonus script-path=https://raw.githubusercontent.com/x270612734-png/xzy0825/main/wetalk.js,timeout=60,tag=WeTalk获取token
-cron "0 8,20 * * *" script-path=https://raw.githubusercontent.com/x270612734-png/xzy0825/main/pingme.js,tag=PingMe签到,timeout=600,enable=true
-cron "30 8,20 * * *" script-path=https://raw.githubusercontent.com/x270612734-png/xzy0825/main/wetalk.js,tag=WeTalk签到,timeout=600,enable=true
+http-request ^https:\/\/api\.pingmeapp\.net\/app\/queryBalanceAndBonus script-path=https://raw.githubusercontent.com/xzy0073/xzy0825/main/pingme.js,timeout=60,tag=PingMe获取token
+http-request ^https:\/\/api\.wetalkapp\.com\/app\/queryBalanceAndBonus script-path=https://raw.githubusercontent.com/xzy0073/xzy0825/main/wetalk.js,timeout=60,tag=WeTalk获取token
+cron "0 8,20 * * *" script-path=https://raw.githubusercontent.com/xzy0073/xzy0825/main/pingme.js,tag=PingMe签到,timeout=600,enable=true
+cron "30 8,20 * * *" script-path=https://raw.githubusercontent.com/xzy0073/xzy0825/main/wetalk.js,tag=WeTalk签到,timeout=600,enable=true
 
 [MITM]
 hostname = api.pingmeapp.net, api.wetalkapp.com

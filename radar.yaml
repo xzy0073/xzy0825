@@ -16,7 +16,7 @@ env_schema:
 scriptings:
   - generic:
       name: "radar"
-      script_url: "https://raw.githubusercontent.com/x270612734-png/xzy0825/main/radar.js"
+      script_url: "https://raw.githubusercontent.com/xzy0073/xzy0825/main/radar.js"
       update_interval: 300
       timeout: 30
 

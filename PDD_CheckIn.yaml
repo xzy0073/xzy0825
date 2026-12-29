@@ -42,14 +42,14 @@ scriptings:
   - http_request:
       name: 拼多多抓取CK
       match: '^https:\/\/(?:m\.pinduoduo\.net|api\.pinduoduo\.com\/api|mobile\.yangkeduo\.com)\/'
-      script_url: https://raw.githubusercontent.com/x270612734-png/xzy0825/main/PDD_CheckIn.js
+      script_url: https://raw.githubusercontent.com/xzy0073/xzy0825/main/PDD_CheckIn.js
       timeout: 10
       env:
         PDD_CAPTURE: '{{{获取CK}}}'
   - schedule:
       name: 拼多多打卡
       cron: '{{{签到分钟}}} {{{签到小时}}} * * *'
-      script_url: https://raw.githubusercontent.com/x270612734-png/xzy0825/main/PDD_CheckIn.js
+      script_url: https://raw.githubusercontent.com/xzy0073/xzy0825/main/PDD_CheckIn.js
       timeout: 180
       env:
         PDD_SIGN: '{{{自动签到}}}'

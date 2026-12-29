@@ -3,8 +3,8 @@
 #!category=解锁
 
 [Script]
-http-response ^https?:\/\/(www\.)?haijiao\.com\/api\/ script-path=https://raw.githubusercontent.com/x270612734-png/xzy0825/main/surge/haijiao.js,requires-body=true,timeout=20,tag=海角API
-http-response ^https?:\/\/ts\d+\.hj\d+\.top\/.*\.m3u8(\?.*)?$ script-path=https://raw.githubusercontent.com/x270612734-png/xzy0825/main/surge/haijiao.js,requires-body=true,timeout=20,tag=海角m3u8
+http-response ^https?:\/\/(www\.)?haijiao\.com\/api\/ script-path=https://raw.githubusercontent.com/xzy0073/xzy0825/main/surge/haijiao.js,requires-body=true,timeout=20,tag=海角API
+http-response ^https?:\/\/ts\d+\.hj\d+\.top\/.*\.m3u8(\?.*)?$ script-path=https://raw.githubusercontent.com/xzy0073/xzy0825/main/surge/haijiao.js,requires-body=true,timeout=20,tag=海角m3u8
 
 [Mitm]
 hostname = haijiao.com, www.haijiao.com, *.haijiao.com, *.hj260302818.top, *.hj*.top, ts*.hj*.top

@@ -54,22 +54,22 @@ scriptings:
 - schedule:
     name: PingMe签到任务
     cron: 0 8,20 * * *
-    script_url: https://raw.githubusercontent.com/x270612734-png/xzy0825/main/pingme.js
+    script_url: https://raw.githubusercontent.com/xzy0073/xzy0825/main/pingme.js
     timeout: 600
 - schedule:
     name: WeTalk签到任务
     cron: 30 8,20 * * *
-    script_url: https://raw.githubusercontent.com/x270612734-png/xzy0825/main/wetalk.js
+    script_url: https://raw.githubusercontent.com/xzy0073/xzy0825/main/wetalk.js
     timeout: 600
 - http_request:
     name: PingMe (token）
     match: ^https:\/\/api\.pingmeapp\.net\/app\/queryBalanceAndBonus
-    script_url: https://raw.githubusercontent.com/x270612734-png/xzy0825/main/pingme.js
+    script_url: https://raw.githubusercontent.com/xzy0073/xzy0825/main/pingme.js
     timeout: 300
 - http_request:
     name: WeTalk（token）
     match: ^https:\/\/api\.wetalkapp\.com\/app\/queryBalanceAndBonus
-    script_url: https://raw.githubusercontent.com/x270612734-png/xzy0825/main/wetalk.js
+    script_url: https://raw.githubusercontent.com/xzy0073/xzy0825/main/wetalk.js
     timeout: 300
 mitm:
   hostnames:
